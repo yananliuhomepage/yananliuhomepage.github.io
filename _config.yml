@@ -8,14 +8,13 @@ middle_name:
 last_name: Liu
 # chinese_last_name: 刘
 # chinese_first_name: 亚楠
-email: yaananliu@gmail.com
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+email: yanan.liu@newcastle.edu.au
+description: Yanan Liu, Lecturer in the School of Engineering at the University of Newcastle, Australia. Research: quantum feedback control, quantum optimal control and quantum noise mitigation.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website  # add your own keywords or leave empty
+keywords: Yanan Liu, quantum control, quantum feedback control, quantum optimal control, quantum noise mitigation, University of Newcastle, quantum engineering
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️  # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -61,9 +60,9 @@ max_width: 800px
 # Open Graph & Schema.org
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: https://yananliu.top/assets/img/prof_pic.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -75,10 +74,10 @@ x_username: # your X handle
 mastodon_username: # your mastodon instance+username in the format instance.tld/@username
 linkedin_username: # your LinkedIn user name
 telegram_username: # your Telegram user name
-scholar_userid: https://scholar.google.com.au/citations?hl=en&user=e07SdM8AAAAJ&view_op=list_works&sortby=pubdate
+scholar_userid: e07SdM8AAAAJ
 semanticscholar_id: # your Semantic Scholar ID
 whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
-orcid_id: https://orcid.org/0000-0002-7136-6777
+orcid_id: 0000-0002-7136-6777
 medium_username: # your Medium username
 quora_username: # your Quora username
 publons_id: # your ID on Publons
