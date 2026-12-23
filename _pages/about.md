@@ -23,7 +23,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am a Lecturer in the [School of Engineering, University of Newcastle](https://www.newcastle.edu.au/school/engineering), Australia, where I joined in March 2024. I also serve as Deputy Program Convenor for several undergraduate engineering programs (2026–2027), and I am an Adjunct Member of the [Centre for Quantum Dynamics](https://www.griffith.edu.au/centre-quantum-dynamics) at Griffith University.
+I am a Lecturer in the [School of Engineering, University of Newcastle](https://www.newcastle.edu.au/school/engineering), Australia, where I joined in March 2024. I am also an Adjunct Member of the [Centre for Quantum Dynamics](https://www.griffith.edu.au/centre-quantum-dynamics) at Griffith University.
 
 I am a recipient of a Humboldt Research Fellowship from the Alexander von Humboldt Foundation of Germany, which I held at the University of Duisburg-Essen from November 2024 to October 2025.
 
