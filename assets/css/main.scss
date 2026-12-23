@@ -28,3 +28,5 @@ body { line-height: 1.65; }
 .profile img { border-radius: 12px; box-shadow: 0 4px 18px rgba(0,0,0,.15); }
 .news table td { padding-top: .45rem; padding-bottom: .45rem; }
 .publications .abbr abbr { background-color: var(--global-theme-color) !important; }
+
+.news .table-responsive { max-height: 320px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
