@@ -6,7 +6,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 3 0 obj
-<< /Length 3421 >>
+<< /Length 3428 >>
 stream
 BT /F2 16 Tf 56 800 Td (Yanan Liu) Tj ET
 BT /F1 11 Tf 56 777 Td (Lecturer, School of Engineering, University of Newcastle, Australia) Tj ET
@@ -34,57 +34,112 @@ BT /F1 11 Tf 56 391 Td (2022  Griffith Sciences Advancing Women Grant \(AUD 5,00
 BT /F1 11 Tf 56 373 Td (2021  Dean's Award for Outstanding PhD Theses, UNSW) Tj ET
 BT /F1 11 Tf 56 355 Td () Tj ET
 BT /F2 13 Tf 56 337 Td (Professional Service) Tj ET
-BT /F1 11 Tf 56 317 Td (Workshop Chair, IEEE qCCL 2027; Program Committee, IEEE qCCL 2025 and 2026.) Tj ET
-BT /F1 11 Tf 56 299 Td () Tj ET
-BT /F2 13 Tf 56 281 Td (Selected Publications) Tj ET
-BT /F1 10 Tf 56 261 Td (- Y. Liu, H. Song, A. Chantasri, H. M. Wiseman, Multi-level Random-Telegraph Noise Mitigation) Tj ET
-BT /F1 10 Tf 56 244 Td (  using a Single Spectator Qubit, arXiv:2607.17202 \(2026\).) Tj ET
-BT /F1 10 Tf 56 227 Td (- Y. Liu, A. Chantasri, H. Song, H. M. Wiseman, Imperfection analysis for random-telegraph-noise) Tj ET
-BT /F1 10 Tf 56 210 Td (  mitigation using spectator qubits, Phys. Rev. A 113, 052405 \(2026\).) Tj ET
-BT /F1 10 Tf 56 193 Td (- C. Song, Y. Liu, G. Zhang, H. Mo, D. Dong, Evolutionary Optimization-Based Design of LQG) Tj ET
-BT /F1 10 Tf 56 176 Td (  Controllers in Quantum Coherent Feedback, IEEE Trans. Cybern. 56\(5\), 2791-2804 \(2026\).) Tj ET
-BT /F1 10 Tf 56 159 Td (- C. Song, Y. Liu, D. Dong, H. Yonezawa, Fast State Stabilization Using Deep Reinforcement) Tj ET
-BT /F1 10 Tf 56 142 Td (  Learning for Measurement-Based Quantum Feedback Control, IEEE Trans. Quantum Eng. 6, 2100916) Tj ET
-BT /F1 10 Tf 56 125 Td (  \(2025\).) Tj ET
-BT /F1 10 Tf 56 108 Td (- Y. Liu, W. J. Munro, J. Twamley, A quantum ticking self-oscillator using delayed feedback, New) Tj ET
-BT /F1 10 Tf 56 91 Td (  J. Phys. \(2023\).) Tj ET
-BT /F1 10 Tf 56 74 Td (- Y. Liu, D. Dong, I. R. Petersen, H. Yonezawa, Fault-tolerant H-infinity control for optical) Tj ET
+BT /F1 11 Tf 56 317 Td (2025-  Chair, TC on Quantum Control and Quantum Computing, Asian Control Association) Tj ET
+BT /F1 11 Tf 56 299 Td (2024-  Member, TC on Quantum Computing, Systems and Control, IEEE Control Systems Society) Tj ET
+BT /F1 11 Tf 56 281 Td (2027  Workshop Chair, IEEE qCCL; 2025-2026 Program Committee, IEEE qCCL; 2025 Invited Sessions Chair, IEEE qCCL) Tj ET
+BT /F1 11 Tf 56 263 Td (2019  Organizing Committee, Quantum Science, Engineering and Technology Conference) Tj ET
+BT /F1 11 Tf 56 245 Td () Tj ET
+BT /F2 13 Tf 56 227 Td (Publications) Tj ET
+BT /F1 11 Tf 56 207 Td () Tj ET
+BT /F2 12 Tf 56 189 Td (Journal Articles and Preprints) Tj ET
+BT /F1 10 Tf 56 170 Td (- Song, Chunxiang, Liu*, Yanan, Zhang, Guofeng, Mo, Huadong, Dong, Daoyi, Evolutionary) Tj ET
+BT /F1 10 Tf 56 153 Td (  Optimization-Based Design of LQG Controllers in Quantum Coherent Feedback, IEEE Transactions on) Tj ET
+BT /F1 10 Tf 56 136 Td (  Cybernetics 56, 2791--2804 \(2026\).) Tj ET
+BT /F1 10 Tf 56 119 Td (- Liu, Yanan, Song, Hongting, Chantasri, Areeya, Wiseman, Howard M, Multi-level Random-Telegraph) Tj ET
+BT /F1 10 Tf 56 102 Td (  Noise Mitigation using a Single Spectator Qubit, arXiv preprint arXiv:2607.17202 \(2026\).) Tj ET
+BT /F1 10 Tf 56 85 Td (- Liu, Yanan, Chantasri, Areeya, Song, Hongting, Wiseman, Howard M, Imperfection analysis for) Tj ET
+BT /F1 10 Tf 56 68 Td (  random-telegraph-noise mitigation using spectator qubits, Physical Review A 113, 052405 \(2026\).) Tj ET
 endstream
 endobj
 4 0 obj
-<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 595 842] /Contents 3 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 5 0 obj
-<< /Length 426 >>
+<< /Length 4801 >>
 stream
-BT /F1 10 Tf 56 800 Td (  parametric oscillators with pumping fluctuations, Automatica 140, 110236 \(2022\).) Tj ET
-BT /F1 10 Tf 56 783 Td (- Y. Liu et al., Fault-Tolerant Coherent H-infinity Control for Linear Quantum Systems, IEEE) Tj ET
-BT /F1 10 Tf 56 766 Td (  Trans. Autom. Control 67\(10\), 5087-5101 \(2021\).) Tj ET
-BT /F1 10 Tf 56 749 Td (- Full list: https://scholar.google.com.au/citations?user=e07SdM8AAAAJ) Tj ET
+BT /F1 10 Tf 56 800 Td (- Taslima, Eram, Liu, Yanan, Kamal, Shyam, Saket, RK, Finite-time stabilization of stochastic) Tj ET
+BT /F1 10 Tf 56 783 Td (  spin-12 system via strict Lyapunov control, Franklin Open, 100353 \(2025\).) Tj ET
+BT /F1 10 Tf 56 766 Td (- Song, Chunxiang, Liu*, Yanan, Dong, Daoyi, Yonezawa, Hidehiro, Fast state stabilization using) Tj ET
+BT /F1 10 Tf 56 749 Td (  deep reinforcement learning for measurement-based quantum feedback control, IEEE Transactions) Tj ET
+BT /F1 10 Tf 56 732 Td (  on Quantum Engineering 6, 2100916 \(2025\).) Tj ET
+BT /F1 10 Tf 56 715 Td (- Tonekaboni, Behnam, Chantasri, Areeya, Song, Hongting, Liu, Yanan, Wiseman, Howard M, Greedy) Tj ET
+BT /F1 10 Tf 56 698 Td (  versus map-based optimized adaptive algorithms for random-telegraph-noise mitigation by) Tj ET
+BT /F1 10 Tf 56 681 Td (  spectator qubits, Physical Review A 107, 032401 \(2023\).) Tj ET
+BT /F1 10 Tf 56 664 Td (- Liu*, Yanan, Munro, William J, Twamley*, Jason, A quantum ticking self-oscillator using delayed) Tj ET
+BT /F1 10 Tf 56 647 Td (  feedback, New Journal of Physics \(2023\).) Tj ET
+BT /F1 10 Tf 56 630 Td (- Cheng, Xin, Lu, Xiujuan, Liu, Yanan, Kuang, Sen, Comparison of differential evolution, particle) Tj ET
+BT /F1 10 Tf 56 613 Td (  swarm optimization, quantum-behaved particle swarm optimization, and quantum evolutionary) Tj ET
+BT /F1 10 Tf 56 596 Td (  algorithm for preparation of quantum states, Chinese Physics B 32, 020202 \(2023\).) Tj ET
+BT /F1 10 Tf 56 579 Td (- Liu, Yanan, Dong, Daoyi, Petersen, Ian R, Yonezawa, Hidehiro, Fault-tolerant H∞ control for) Tj ET
+BT /F1 10 Tf 56 562 Td (  optical parametric oscillators with pumping fluctuations, Automatica 140, 110236 \(2022\).) Tj ET
+BT /F1 10 Tf 56 545 Td (- Li, Gan, Liu, Yanan, Kuang, Sen, Xiang, Chengdi, Approximate bang-bang control assisted rapid) Tj ET
+BT /F1 10 Tf 56 528 Td (  switching feedback stabilization for stochastic qubit systems, Journal of the Franklin) Tj ET
+BT /F1 10 Tf 56 511 Td (  Institute 359, 2073--2091 \(2022\).) Tj ET
+BT /F1 10 Tf 56 494 Td (- Liu, Yanan, Dong, Daoyi, Petersen, Ian R, Gao, Qing, Ding, Steven X, Yokoyama, Shota, Yonezawa,) Tj ET
+BT /F1 10 Tf 56 477 Td (  Hidehiro, Fault-Tolerant Coherent H∞ Control for Linear Quantum Systems, IEEE Transactions on) Tj ET
+BT /F1 10 Tf 56 460 Td (  Automatic Control 67, 5087--5101 \(2021\).) Tj ET
+BT /F1 10 Tf 56 443 Td (- Liu, Yanan, Dong, Daoyi, Kuang, Sen, Petersen, Ian R, Yonezawa, Hidehiro, Two-step feedback) Tj ET
+BT /F1 10 Tf 56 426 Td (  preparation of entanglement for qubit systems with time delay, Automatica 125, 109174 \(2021\).) Tj ET
+BT /F1 10 Tf 56 409 Td (- Kuang, Sen, Li, Gan, Liu, Yanan, Sun, Xiaqing, Cong, Shuang, Rapid feedback stabilization of) Tj ET
+BT /F1 10 Tf 56 392 Td (  quantum systems with application to preparation of multiqubit entangled states, IEEE) Tj ET
+BT /F1 10 Tf 56 375 Td (  Transactions on Cybernetics 52, 11213--11225 \(2021\).) Tj ET
+BT /F1 10 Tf 56 358 Td (- Liu, Yanan, Dong, Daoyi, Petersen, Ian R, Yonezawa, Hidehiro, Filter-based feedback control for) Tj ET
+BT /F1 10 Tf 56 341 Td (  a class of Markovian open quantum systems, IEEE Control Systems Letters 3, 565--570 \(2019\).) Tj ET
+BT /F1 10 Tf 56 324 Td (- Sun, Xiaqing, Kuang, Sen, Liu, Yanan, Zhou, Juan, Cong, Shuang, Feedback stabilization of) Tj ET
+BT /F1 10 Tf 56 307 Td (  N-dimensional stochastic quantum systems based on bang-bang control, Control Theory and) Tj ET
+BT /F1 10 Tf 56 290 Td (  Technology 15, 206--218 \(2017\).) Tj ET
+BT /F1 10 Tf 56 273 Td (- Liu, Yanan, Kuang, Sen, Cong, Shuang, Lyapunov-based feedback preparation of GHZ entanglement) Tj ET
+BT /F1 10 Tf 56 256 Td (  of $ N $-qubit systems, IEEE Transactions on Cybernetics 47, 3827--3839 \(2016\).) Tj ET
+BT /F1 11 Tf 56 239 Td () Tj ET
+BT /F2 12 Tf 56 221 Td (Conference Papers) Tj ET
+BT /F1 10 Tf 56 202 Td (- Song, Chunxiang, Liu, Yanan, Dong, Daoyi, Mo, Huadong, Control Hamiltonian selection for) Tj ET
+BT /F1 10 Tf 56 185 Td (  quantum state stabilization using deep reinforcement learning, 2024 43rd Chinese Control) Tj ET
+BT /F1 10 Tf 56 168 Td (  Conference \(CCC\), 6783--6788 \(2024\).) Tj ET
+BT /F1 10 Tf 56 151 Td (- Song, Chunxiang, Liu, Yanan, McManus, David, Dong, Daoyi, Learning Control with Evolution) Tj ET
+BT /F1 10 Tf 56 134 Td (  Strategy for Inhomogeneous Open Quantum Ensembles, 2022 IEEE International Conference on) Tj ET
+BT /F1 10 Tf 56 117 Td (  Systems, Man, and Cybernetics \(SMC\), 2123--2128 \(2022\).) Tj ET
+BT /F1 10 Tf 56 100 Td (- Liu, Yanan, Dong, Daoyi, Petersen, Ian R, Gao, Qing, Ding, Steven X, Yonezawa, Hidehiro,) Tj ET
+BT /F1 10 Tf 56 83 Td (  Coherent H∞ control for Markovian jump linear quantum systems, IFAC-PapersOnLine 53, 269--274) Tj ET
+BT /F1 10 Tf 56 66 Td (  \(2020\).) Tj ET
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 595 842] /Contents 5 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
 endobj
 7 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+<< /Length 563 >>
+stream
+BT /F1 10 Tf 56 800 Td (- Liu, Yanan, Dong, Daoyi, Petersen, Ian R, Kuang, Sen, Yonezawa, Hidehiro, Feedback preparation) Tj ET
+BT /F1 10 Tf 56 783 Td (  of Bell states for two-qubit systems with time delay, 2019 American Control Conference \(ACC\),) Tj ET
+BT /F1 10 Tf 56 766 Td (  5008--5013 \(2019\).) Tj ET
+BT /F1 10 Tf 56 749 Td (- Argha, Ahmadreza, Su, Steven W, Liu, Yanan, Celler, Branko G, Control Allocation Based Sliding) Tj ET
+BT /F1 10 Tf 56 732 Td (  Mode Fault Tolerant Control, 2019 American Control Conference \(ACC\), 3752--3757 \(2019\).) Tj ET
+endstream
 endobj
 8 0 obj
-<< /Type /Catalog /Pages 7 0 R >>
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 595 842] /Contents 7 0 R /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> >>
+endobj
+9 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 9 0 R >>
 endobj
 xref
-0 9
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
 0000000079 00000 n 
 0000000154 00000 n 
-0000003627 00000 n 
-0000003763 00000 n 
-0000004240 00000 n 
-0000004376 00000 n 
-0000004439 00000 n 
+0000003634 00000 n 
+0000003770 00000 n 
+0000008623 00000 n 
+0000008759 00000 n 
+0000009373 00000 n 
+0000009509 00000 n 
+0000009578 00000 n 
 trailer
-<< /Size 9 /Root 8 0 R >>
+<< /Size 11 /Root 10 0 R >>
 startxref
-4488
+9628
 %%EOF
