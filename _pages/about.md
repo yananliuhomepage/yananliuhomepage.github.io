@@ -31,6 +31,13 @@ Prior to joining the University of Newcastle, I was a Research Fellow at Griffit
 
 I completed my Ph.D. in Electrical Engineering at UNSW Canberra in 2021, under the supervision of [Prof. Daoyi Dong](https://profiles.uts.edu.au/Daoyi.Dong) (now at the Australian Artificial Intelligence Institute, University of Technology Sydney), [Dr Hidehiro Yonezawa](https://www.riken.jp/en/research/labs/rqc/opt_qtm_ctrl_res/index.html) (now Team Director of the Optical Quantum Control Research Team, RIKEN Center for Quantum Computing) and [Prof. Ian Petersen](https://eng.anu.edu.au/people/ian-petersen) (Australian National University).
 
+## Professional service
+
+- Chair, Technical Committee on Quantum Control and Quantum Computing, Asian Control Association (2025–present)
+- Member, Technical Committee on Quantum Computing, Systems and Control, IEEE Control Systems Society (2024–present)
+- Workshop Chair, IEEE qCCL 2027; Program Committee member, IEEE qCCL 2025 & 2026; Invited Sessions Chair, IEEE qCCL 2025
+- Organizing Committee member, Quantum Science, Engineering and Technology Conference 2019
+
 ## Research interests
 
 <div class="row">
