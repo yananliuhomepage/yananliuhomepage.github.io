@@ -23,7 +23,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-<style>.news .table-responsive{max-height:238px!important;overflow-y:auto!important;overscroll-behavior:contain;scrollbar-width:thin}</style>
+<style>.news .table-responsive{max-height:314px!important;overflow-y:auto!important;overscroll-behavior:contain;scrollbar-width:thin}</style>
 
 I am a Lecturer in the [School of Engineering, University of Newcastle](https://www.newcastle.edu.au/school/engineering), Australia, where I joined in March 2024. I am also an Adjunct Member of the [Centre for Quantum Dynamics](https://www.griffith.edu.au/centre-quantum-dynamics) at Griffith University.
 
