@@ -23,14 +23,27 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Hey, thanks for stopping by! 👋
+I am a Lecturer in the [School of Engineering, University of Newcastle](https://www.newcastle.edu.au/school/engineering), Australia, where I joined in March 2024. I also serve as Deputy Program Convenor for several undergraduate engineering programs (2026–2027), and I am an Adjunct Member of the [Centre for Quantum Dynamics](https://www.griffith.edu.au/centre-quantum-dynamics) at Griffith University.
 
-I am a Lecturer in the [School of Engineering, University of Newcastle](https://www.newcastle.edu.au/school/engineering), Australia, where I joined in March 2024. 
+I am a recipient of a Humboldt Research Fellowship from the Alexander von Humboldt Foundation of Germany, which I held at the University of Duisburg-Essen from November 2024 to October 2025.
 
-I am a recipient of a Humboldt Research Fellowship from the Alexander von Humboldt Foundation of Germany.
+Prior to joining the University of Newcastle, I was a Research Fellow at Griffith University, working with [Prof. Howard Wiseman](https://experts.griffith.edu.au/18725-howard-wiseman), from 06/2022 to 02/2024. I was a Postdoctoral Scholar supervised by [Prof. Jason Twamley](https://www.oist.jp/research/research-units/qmech/jason-twamley) at the [Okinawa Institute of Science and Technology](https://groups.oist.jp/qmech) from 03/2021 to 05/2022, and a Research Associate advised by [Prof. Daoyi Dong](https://profiles.uts.edu.au/Daoyi.Dong) at [UNSW Canberra](https://www.unsw.edu.au/canberra) from 12/2020 to 02/2021.
 
-Prior to joining the University of Newcastle, I served as a Research Fellow at [Griffith University](https://www.griffith.edu.au/centre-quantum-dynamics), working with [Prof. Howard Wiseman](https://experts.griffith.edu.au/18725-howard-wiseman), from 06/2022 to 02/2024. I held a Postdoctoral Scholar supervised by [Prof. Jason Twamley](https://www.oist.jp/research/research-units/qmech/jason-twamley) at [Okinawa Institute of Science and Technology](https://groups.oist.jp/qmech) from 03/2021 to 05/2022. From 12/2020 to 02/2021, I was a Research Associate advised by [Prof. Daoyi Dong](https://profiles.uts.edu.au/Daoyi.Dong) at [University of New South Wales, Canberra](https://www.unsw.edu.au/canberra) (UNSW Canberra).
+I completed my Ph.D. in Electrical Engineering at UNSW Canberra in 2021, under the supervision of Prof. Daoyi Dong, [Dr Hidehiro Yonezawa](https://www.riken.jp/en/research/labs/rqc/opt_qtm_ctrl_res/index.html#member) and [Prof. Ian Petersen](https://researchportalplus.anu.edu.au/en/persons/ian-petersen).
 
-I completed my Ph.D. in Electronic Engineering at [UNSW Canberra](https://www.unsw.edu.au/canberra) in 2021, under the supervision of [Prof. Daoyi Dong](https://profiles.uts.edu.au/Daoyi.Dong), [Dr Hidehiro Yonezawa](https://www.riken.jp/en/research/labs/rqc/opt_qtm_ctrl_res/index.html#member) and [Prof. Ian Petersen](https://researchportalplus.anu.edu.au/en/persons/ian-petersen).
+## Research interests
 
-My research interests include the quantum feedback control, quantum optimal control and quantum noise mitigation.
+<div class="row">
+  <div class="col-md-4">
+    <h5>Quantum feedback control</h5>
+    <p>Measurement-based and coherent feedback, Lyapunov and fault-tolerant control of open quantum systems.</p>
+  </div>
+  <div class="col-md-4">
+    <h5>Quantum optimal control</h5>
+    <p>Learning-based and evolutionary optimization for controller design, including deep reinforcement learning.</p>
+  </div>
+  <div class="col-md-4">
+    <h5>Quantum noise mitigation</h5>
+    <p>Spectator-qubit sensing and mitigation of random telegraph noise in superconducting qubits.</p>
+  </div>
+</div>

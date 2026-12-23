@@ -30,9 +30,12 @@
 - title: Experience
   type: time_table
   contents:
-    - title: Lecturer (ongoing)
+    - title: Lecturer (ongoing); Deputy Program Convenor (2026-2027)
       institution: School of Engineering, University of Newcastle, Australia
-      year: 03.2024 - 
+      year: 03.2024 -
+    - title: Adjunct Member
+      institution: Centre for Quantum Dynamics, Griffith University, Australia
+      year: 2024 -
       # description:
       #   - Description 1.
       #   - Description 2.
@@ -68,6 +71,9 @@
 - title: Grants
   type: time_table
   contents:
+    - year: 2024 - 2025
+      items:
+        - Alexander von Humboldt Research Fellowship for postdoctoral researchers (University of Duisburg-Essen, Germany)
     - year: 2022
       items: 
         - Griffith Sciences Advancing Women Grant (AUD 5000)
@@ -91,16 +97,22 @@
 - title: Academic Interests
   type: nested_list
   contents:
-    - title: Topic 1.
-      items: 
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+    - title: Quantum feedback control
       items:
-        - Description 1.
-        - Description 2.
+        - Measurement-based and coherent feedback, fault-tolerant and Lyapunov control.
+    - title: Quantum optimal control
+      items:
+        - Learning-based and evolutionary optimization for quantum controller design.
+    - title: Quantum noise mitigation
+      items:
+        - Spectator-qubit sensing and random telegraph noise mitigation.
 
-- title: Other Interests
-  type: list
+- title: Professional Service
+  type: time_table
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - year: 2027
+      items:
+        - Workshop Chair, IEEE International Conference on Quantum Computing and Communications Learning (qCCL)
+    - year: 2025 - 2026
+      items:
+        - Program Committee member, IEEE qCCL 2025 and qCCL 2026
