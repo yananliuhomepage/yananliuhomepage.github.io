@@ -36,14 +36,14 @@ I completed my Ph.D. in Electrical Engineering at UNSW Canberra in 2021, under t
 <div class="row">
   <div class="col-md-4">
     <h5>Quantum feedback control</h5>
-    <p>Measurement-based and coherent feedback, Lyapunov and fault-tolerant control of open quantum systems.</p>
+    <p>How to steer and stabilize open quantum systems when measurement disturbs them and the controller itself is quantum — provably stable feedback under delay, drift and faults.</p>
   </div>
   <div class="col-md-4">
     <h5>Quantum optimal control</h5>
-    <p>Learning-based and evolutionary optimization for controller design, including deep reinforcement learning.</p>
+    <p>When analytic design runs out, learning and evolutionary optimization design the controller directly against the performance objective, with physical realizability in view.</p>
   </div>
   <div class="col-md-4">
     <h5>Quantum noise mitigation</h5>
-    <p>Spectator-qubit sensing and mitigation of random telegraph noise in superconducting qubits.</p>
+    <p>Structured noise carries information: spectator qubits listen to the environment and turn that listening into real-time mitigation.</p>
   </div>
 </div>

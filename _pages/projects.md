@@ -7,18 +7,22 @@ nav: true
 nav_order: 2
 ---
 
-My research develops control theory and algorithms for quantum systems, with applications to quantum computation, sensing and communication. Current directions include:
+Quantum technologies will only be as good as our ability to control them. Real quantum systems are open, noisy, delayed and imperfect, and the controller itself must often be a quantum system. My research builds the control theory for this regime: how to steer, stabilize and protect quantum states when measurement disturbs the system, when noise is structured and unknown, and when classical intuition about feedback no longer applies.
 
-## Quantum feedback control
+Three questions organize the work:
 
-Measurement-based and coherent feedback control of open quantum systems: Lyapunov-based stabilization, fault-tolerant H∞ control, time-delay compensation and entanglement preparation. Recent work includes deep-reinforcement-learning-based fast state stabilization (IEEE Transactions on Quantum Engineering, 2025).
+## Feedback in a quantum world
 
-## Quantum optimal control
+Classical feedback assumes we can observe a system without changing it and act on it from outside. Neither holds at the quantum scale. I study measurement-based and coherent feedback for open quantum systems — Lyapunov and fault-tolerant designs that keep working under time delay, parameter drift and component faults, and that can prepare and hold fragile states such as entanglement. The goal is feedback that is provably stable, not merely tuned until it works.
 
-Learning-based and evolutionary optimization methods for designing quantum controllers, including LQG controllers in quantum coherent feedback (IEEE Transactions on Cybernetics, 2026) and quantum-behaved particle swarm optimization for quantum state preparation.
+## Learning and optimization for quantum controllers
 
-## Quantum noise mitigation
+Many quantum control problems have no tractable analytic solution: the dynamics are nonlinear, the cost landscape is rugged, and the controller may itself be a dynamical quantum device. I develop learning-based and evolutionary optimization methods that design controllers directly against performance objectives, bringing modern machine learning into quantum control while keeping physical realizability in view.
 
-Using spectator qubits to sense and mitigate random telegraph noise (RTN) in superconducting qubits: greedy and map-based adaptive algorithms, imperfection analysis (Physical Review A, 2026), and multi-level RTN mitigation with a single spectator qubit (arXiv:2607.17202).
+## Noise as a signal, not just an enemy
+
+Decoherence is usually treated as something to endure. Structured noise, however, carries information: a spectator qubit can listen to the environment that disturbs its neighbour, and that listening can be turned into mitigation. I work on sensing, characterizing and cancelling random telegraph noise and related imperfections, so that quantum hardware can correct for its own environment in real time.
+
+Together, these directions aim at quantum systems that are robust by design — controlled, learned and self-correcting — on the path from laboratory demonstrations to dependable quantum computation, sensing and communication.
 
 See [Publications](/publications/) for the full list.
